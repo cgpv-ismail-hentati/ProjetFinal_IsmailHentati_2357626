@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 /// <summary>
 /// Controle le joueur: A/D le tournent, W/S le font avancer ou reculer, Espace le fait sauter.
-/// Code inspire de mon prjet miniput
+/// Code inspire de mon projet miniputt
 /// aide par Claude pour quelques ameliorations et quelques suggestions
 /// </summary>
 [RequireComponent (typeof(Rigidbody))]

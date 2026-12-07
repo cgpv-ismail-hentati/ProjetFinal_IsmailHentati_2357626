@@ -9,7 +9,7 @@ using UnityEngine.UI;
 /// Fait rouler la machine a etats du jeu: Menu, CompteARebours, EnJeu, Fin.
 /// Donne aux etats des methodes pour agir sur la scene.
 /// Inspire des notes de cours et de mon jeu (mini-putt).
-/// Utilisation de Claude pour organiser le script et pour quelques ameliorations et quelques suggestions pour éviter des erreus de unity.
+/// Utilisation de Claude pour organiser le script et pour quelques ameliorations et quelques suggestions pour éviter des erreurs d'Unity.
 /// </summary>
 public class Jeu : MonoBehaviour
 {
