@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b368bbe33c586d4f816ef8634636c87, type: 3}
+  m_Name: PieceBronze
+  m_EditorClassIdentifier: Assembly-CSharp::DonneesPiece
+  nom: Bronze
+  valeur: 1
+  materiau: {fileID: 2100000, guid: 589efd588aed9a941bb6d42315a2fe6d, type: 2}

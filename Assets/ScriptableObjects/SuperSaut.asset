@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09d7d570341051d45bd0be2b92af180a, type: 3}
+  m_Name: SuperSaut
+  m_EditorClassIdentifier: Assembly-CSharp::DonneesBonus
+  multiplicateurVitesse: 1
+  multiplicateurSaut: 1.5
+  duree: 5
+  materiau: {fileID: 2100000, guid: f5175e75bf0f2eb4baa5e6dfe363e7bf, type: 2}
