@@ -46,7 +46,7 @@ public class Piece : MonoBehaviour
     /// Applique un type de piece: garde ses donnees et change le materiau du visuel.
     /// </summary>
     /// <param name="donnees">Type de piece a appliquer</param>
-    public void AppliquerDonnees(DonneesPiece donnees)
+    private void AppliquerDonnees(DonneesPiece donnees)
     {
         this.donnees = donnees;
         visuel.material = donnees.Materiau;

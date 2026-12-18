@@ -76,7 +76,7 @@ public class CompteurPieces : MonoBehaviour
     }
 
     /// <summary>
-    /// Affiche les pieces ramassees, les points requis et le total des points.
+    /// Affiche les pieces ramassees et les points.
     /// </summary>
     private void AfficherTexte()
     {

@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Zone sous le parcours : si le joueur tombe, la partie recommence.
-/// Inspire de mon projet miniput
+/// Inspire de mon projet mini-putt
 /// </summary>
 public class DetecteurVolume : MonoBehaviour
 {

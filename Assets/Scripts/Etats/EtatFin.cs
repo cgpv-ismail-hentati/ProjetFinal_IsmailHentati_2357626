@@ -1,5 +1,6 @@
 /// <summary>
 /// Etat de fin : affiche les resultats et attend le clic sur Rejouer.
+/// Utilisation de Claude pour clarifier et ameliorer le code.
 /// </summary>
 public class EtatFin : EtatJeu
 {
